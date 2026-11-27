@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import { Hero } from "@/components/home/Hero";
 import { ServicesSection } from "@/components/home/ServicesSection";
 import { YouTubeSection } from "@/components/youtube/YouTubeSection";
@@ -12,6 +13,9 @@ import { SectionDivider } from "@/components/ui/SectionDivider";
 import { getLatestLives } from "@/lib/youtube";
 
 export default async function Home() {
+  // Textura do hero e o maior elemento pintado no mobile; baixa com prioridade alta.
+  preload("/images/patterns/pattern-10.webp", { as: "image", fetchPriority: "high" });
+
   const { liveVideoUrl, isLiveNow } = await getLatestLives();
 
   return (
