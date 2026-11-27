@@ -9,6 +9,7 @@ export interface SectionTitleProps {
   align?: "left" | "center" | "right";
   light?: boolean;
   className?: string;
+  as?: "h1" | "h2";
 }
 
 export function SectionTitle({
@@ -18,6 +19,7 @@ export function SectionTitle({
   align = "center",
   light = false,
   className,
+  as: Heading = "h2",
 }: SectionTitleProps) {
   const alignClasses = {
     left: "text-left items-start",
@@ -50,14 +52,14 @@ export function SectionTitle({
 
   return (
     <div className={twMerge(clsx("flex flex-col mb-12", alignClasses[align], className))}>
-      <h2
+      <Heading
         className={clsx(
           "text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight",
           light ? "text-white" : "text-marinho"
         )}
       >
         {renderTitle()}
-      </h2>
+      </Heading>
       {subtitle && (
         <p
           className={clsx(
