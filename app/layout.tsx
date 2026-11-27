@@ -94,7 +94,7 @@ export default function RootLayout({
     email: siteConfig.contact.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: siteConfig.location.address,
+      streetAddress: `${siteConfig.location.address}, ${siteConfig.location.neighborhood}`,
       addressLocality: siteConfig.location.city,
       addressRegion: siteConfig.location.state,
       postalCode: siteConfig.location.cep,
@@ -131,7 +131,6 @@ export default function RootLayout({
         "@type": "OpeningHoursSpecification",
         dayOfWeek: ["Thursday"],
         opens: "19:30",
-        closes: "21:00",
         description: "Bethel Kids",
       },
     ],

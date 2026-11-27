@@ -14,19 +14,19 @@ export const metadata: Metadata = {
 const projects = [
   {
     title: "Distribuição de cestas básicas",
-    text: "Assistência contínua a famílias em situação de vulnerabilidade em Vila Isabel e bairros vizinhos de Resende, levando alimento à mesa e apoio fraterno. As cestas são montadas com doações de alimentos não perecíveis e com recursos da igreja.",
+    text: "Distribuímos cerca de 15 cestas básicas por mês a famílias em situação de vulnerabilidade em Vila Isabel e bairros vizinhos de Resende. O trabalho é do ministério de ação social, e qualquer pessoa pode pedir ajuda a um membro da igreja: todos estão orientados a encaminhar o pedido ao ministério.",
   },
   {
     title: "Jantar para as crianças",
-    text: "Depois das atividades do Bethel Kids, às quintas-feiras, servimos um jantar quente e nutritivo a todas as crianças atendidas, preparado por voluntários da igreja.",
+    text: "Toda quinta-feira, logo depois do Bethel Kids, a igreja serve um jantar às crianças. São quase 100 crianças jantando conosco a cada semana. Os pais informam eventuais alergias no cadastro feito na inscrição.",
   },
   {
     title: "Projeto Doce Amor",
-    text: "Aulas de culinária para meninas, combinadas com discipulado bíblico, acolhimento e desenvolvimento de habilidades que ajudam a construir autonomia e autoestima.",
+    text: "Aulas de culinária para meninas de 5 a 16 anos, combinadas com ensino bíblico e acolhimento. As aulas acontecem durante a semana, à noite, são gratuitas e ensinadas por duas chefs formadas em confeitaria. As inscrições são feitas com a irmã Elisangela.",
   },
   {
     title: "Embaixadores do Rei",
-    text: "Organização missionária batista para meninos de 9 a 17 anos, com foco no desenvolvimento físico, moral e espiritual, no estudo da Bíblia, em missões e no serviço ao próximo.",
+    text: "Organização missionária batista para meninos de 9 a 17 anos, com foco no desenvolvimento físico, moral e espiritual, no estudo da Bíblia, em missões e no serviço ao próximo. Os encontros são toda sexta-feira, às 19h30, na igreja.",
   },
 ];
 
@@ -69,7 +69,7 @@ export default function AcaoSocialPage() {
           </h2>
           <ul className="space-y-2 text-white/85 leading-relaxed list-disc pl-5 max-w-2xl">
             <li>Ser voluntário nas atividades com as crianças e nas oficinas.</li>
-            <li>Doar alimentos não perecíveis para as cestas básicas.</li>
+            <li>Doar cestas básicas e produtos de higiene pessoal, os itens de que mais precisamos.</li>
             <li>
               Contribuir financeiramente pela{" "}
               <Link href="/doe" className="underline underline-offset-4 hover:text-ceu">

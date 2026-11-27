@@ -24,7 +24,7 @@ Conhecida afetivamente como a "Igrejinha do cantão" em Vila Isabel: uma comunid
 ## Operating Context
 
 - Acesso preponderante via smartphones em momentos de necessidade emocional ou planejamento de rotina semanal.
-- Rituais da igreja: Culto de Celebração (domingo à noite), Escola Bíblica Dominical (domingo pela manhã), Culto de Oração (quarta-feira à noite), e Pequenos Grupos Multiplicadores (PGMs) nos lares durante a semana.
+- Rituais da igreja: Culto de Celebração (domingo à noite), Escola Bíblica Dominical (domingo pela manhã), Sexta na Brecha (reunião de oração, sexta-feira às 7h30), e Pequenos Grupos Multiplicadores (PGMs) nos lares durante a semana.
 - Moderação pastoral contínua de pedidos de oração para acolhimento espiritual e futura integração com exibição em telão durante cultos.
 
 ## Capabilities and Constraints

@@ -47,13 +47,15 @@ export default function CultosPage() {
               boas-vindas está na porta para recebê-lo, apresentar o espaço e ajudar com o que precisar.
             </p>
             <p>
-              Não há código de vestimenta, e as crianças são bem-vindas. Toda quinta-feira, às 19h30, acontece o Bethel
-              Kids, com atividades seguras e ensino bíblico adequado à idade.
+              Não há código de vestimenta, e as crianças são bem-vindas: durante a pregação dos cultos de domingo, elas
+              vão para o culto infantil. Além disso, toda quinta-feira, às 19h30, acontece o Bethel Kids, com atividades
+              seguras e ensino bíblico adequado à idade. Os cultos duram entre 1h30 e 2h.
             </p>
             <p>
               Estamos em {siteConfig.location.address}, {siteConfig.location.neighborhood}, {siteConfig.location.city}/
               {siteConfig.location.state}. A rua é residencial e tranquila, com espaço para estacionar nas proximidades.
-              Veja o{" "}
+              O ônibus passa em frente à igreja e o ponto fica a cerca de 100 metros da entrada. O templo tem rampa de
+              acesso, banheiro adaptado e fraldário. Veja o{" "}
               <a
                 href={siteConfig.location.googleMapsUrl}
                 target="_blank"

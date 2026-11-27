@@ -24,8 +24,9 @@ export default function ProgramasPage() {
             Ministérios
           </h2>
           <p className="text-base sm:text-lg text-marinho/80 leading-relaxed max-w-3xl mb-8">
-            Cada ministério existe para cuidar de um grupo de pessoas ou de uma necessidade da comunidade. Todos são
-            conduzidos por voluntários da igreja, e quem quiser participar é bem-vindo. Fale com a gente pela página de{" "}
+            Cada ministério existe para cuidar de um grupo de pessoas ou de uma necessidade da comunidade. Aqui, quem
+            participa é chamado de servo: um voluntário da igreja que dedica parte do seu tempo a servir. Quem quiser
+            fazer parte é bem-vindo. Fale com a gente pela página de{" "}
             <Link href="/contato" className="font-bold text-cobalto underline underline-offset-4 hover:text-marinho">
               contato
             </Link>
@@ -36,6 +37,14 @@ export default function ProgramasPage() {
               <li key={ministry.id} className="p-6 rounded-2xl bg-white border border-marinho/10 shadow-xs">
                 <h3 className="text-xl font-extrabold text-marinho mb-2">{ministry.name}</h3>
                 <p className="text-sm sm:text-base text-marinho/80 leading-relaxed">{ministry.description}</p>
+                <dl className="mt-4 space-y-1 text-sm text-marinho/80">
+                  {ministry.details.map((detail) => (
+                    <div key={detail.label}>
+                      <dt className="inline font-bold text-marinho">{detail.label}: </dt>
+                      <dd className="inline">{detail.value}</dd>
+                    </div>
+                  ))}
+                </dl>
               </li>
             ))}
           </ul>
@@ -46,7 +55,7 @@ export default function ProgramasPage() {
             Pequenos Grupos Multiplicadores (PGMs)
           </h2>
           <p className="text-base sm:text-lg text-marinho/80 leading-relaxed max-w-3xl mb-8">
-            Os PGMs são reuniões em casas e na igreja, durante a semana, para comunhão, estudo da Palavra e oração.
+            Os PGMs (Pequenos Grupos Multiplicadores) são reuniões em casas e na igreja, durante a semana, para comunhão, estudo da Palavra e oração.
             São o espaço onde as pessoas se conhecem pelo nome, compartilham a vida e são cuidadas de perto. Se você
             quer participar de um grupo, escolha o mais próximo e apareça, ou peça ajuda pelo WhatsApp da igreja.
           </p>
