@@ -4,7 +4,7 @@ import { PageShell } from "@/components/ui/PageShell";
 import { institution, services, siteConfig } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Contato e localização | Igreja Batista Bethel em Resende",
+  title: "Contato e localização",
   description:
     "Endereço, telefone, WhatsApp e e-mail da Igreja Batista Bethel em Vila Isabel, Resende (RJ). Veja como chegar e os horários dos cultos.",
   alternates: { canonical: "/contato" },

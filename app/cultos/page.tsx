@@ -4,7 +4,7 @@ import { PageShell } from "@/components/ui/PageShell";
 import { faqItems, services, siteConfig } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Cultos e horários | Igreja Batista Bethel em Resende",
+  title: "Cultos e horários",
   description:
     "Horários dos cultos de domingo, da Escola Bíblica Dominical, do Bethel Kids e da reunião de oração da Igreja Batista Bethel em Vila Isabel, Resende (RJ).",
   alternates: { canonical: "/cultos" },

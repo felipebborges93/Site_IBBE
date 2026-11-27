@@ -11,6 +11,7 @@ import { PixSection } from "@/components/home/PixSection";
 import { PrayerSection } from "@/components/home/PrayerSection";
 import { SectionDivider } from "@/components/ui/SectionDivider";
 import { getLatestLives } from "@/lib/youtube";
+import { getUpcomingEvents } from "@/content/events";
 
 export default async function Home() {
   // Textura do hero e o maior elemento pintado no mobile; baixa com prioridade alta.
@@ -45,7 +46,7 @@ export default async function Home() {
       <SectionDivider variant="arc" to="gelo" />
 
       {/* 04. Próximos Encontros / Eventos (#eventos) */}
-      <EventsSection />
+      <EventsSection events={getUpcomingEvents()} />
 
       {/* Divisor Diagonal para Branco */}
       <SectionDivider variant="diagonal" to="white" />

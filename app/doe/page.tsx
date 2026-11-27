@@ -5,7 +5,7 @@ import { CopyPixButton } from "@/components/home/CopyPixButton";
 import { institution, siteConfig } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Dízimos e ofertas | Igreja Batista Bethel em Resende",
+  title: "Dízimos e ofertas",
   description:
     "Como contribuir com a Igreja Batista Bethel em Resende por PIX (CNPJ 04.198.205/0001-84) e para onde vão os recursos.",
   alternates: { canonical: "/doe" },

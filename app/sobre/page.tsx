@@ -4,7 +4,7 @@ import { PageShell } from "@/components/ui/PageShell";
 import { institution, siteConfig } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Sobre nós | Igreja Batista Bethel em Resende",
+  title: "Sobre nós",
   description:
     "Conheça a missão, a visão e os valores da Igreja Batista Bethel em Resende (RJ), uma igreja batista fundada em 2000 e presente em Vila Isabel.",
   alternates: { canonical: "/sobre" },
