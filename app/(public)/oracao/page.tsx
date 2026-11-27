@@ -15,6 +15,7 @@ export default function OracaoPage() {
             highlight="Orar"
             subtitle="Compartilhe seu motivo de oração ou agradecimento. Nossa equipe pastoral e de intercessão acolhe cada mensagem com sigilo e carinho."
             align="center"
+            as="h1"
           >
             Estamos aqui para orar por você
           </SectionTitle>
