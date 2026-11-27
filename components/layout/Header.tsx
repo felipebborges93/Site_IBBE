@@ -2,31 +2,18 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { List } from "@phosphor-icons/react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "./Logo";
 import { HeaderScrollWatcher } from "./HeaderScrollWatcher";
 import { MobileDrawer } from "./MobileDrawer";
-import { useScrollspy } from "@/hooks/useScrollspy";
-
-const navLinks = [
-  { label: "Início", href: "#inicio", id: "inicio" },
-  { label: "Cultos", href: "#cultos", id: "cultos" },
-  { label: "Lives", href: "#lives", id: "lives" },
-  { label: "Nossa história", href: "#historia", id: "historia" },
-  { label: "Eventos", href: "#eventos", id: "eventos" },
-  { label: "PGMs", href: "#grupos", id: "grupos" },
-  { label: "Ação Social", href: "#acao-social", id: "acao-social" },
-  { label: "Oração", href: "#oracao", id: "oracao" },
-  { label: "Contato", href: "#contato", id: "contato" },
-];
-
-const sectionIds = navLinks.map((link) => link.id);
+import { navLinks, isActivePath } from "./navLinks";
 
 export function Header() {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
-  const activeId = useScrollspy(sectionIds, "-20% 0px -70% 0px");
+  const pathname = usePathname();
 
   const openDrawer = () => setIsDrawerOpen(true);
   const closeDrawer = () => setIsDrawerOpen(false);
@@ -45,7 +32,7 @@ export function Header() {
             <nav aria-label="Navegação principal" className="hidden xl:flex items-center gap-3 2xl:gap-5 flex-1 justify-center">
 
               {navLinks.map((link) => {
-                const isActive = activeId === link.id;
+                const isActive = isActivePath(pathname, link.href);
                 return (
                   <Link
                     key={link.href}
@@ -66,7 +53,7 @@ export function Header() {
             <div className="flex items-center gap-2 sm:gap-3 shrink-0">
               {/* Botão CTA Principal */}
               <Button
-                href="#contato"
+                href="/contato"
                 variant="primary"
                 size="sm"
                 className="hidden sm:inline-flex whitespace-nowrap text-xs font-semibold px-4 py-2"
@@ -94,7 +81,6 @@ export function Header() {
       <MobileDrawer
         isOpen={isDrawerOpen}
         onClose={closeDrawer}
-        activeId={activeId}
       />
     </>
   );

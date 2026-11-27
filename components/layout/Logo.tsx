@@ -12,7 +12,7 @@ export interface LogoProps {
 export function Logo({ className, light = false }: LogoProps) {
   return (
     <Link
-      href="#inicio"
+      href="/"
       className={twMerge(
         clsx(
           "inline-flex items-center gap-3 select-none group min-h-[44px] focus:outline-none",
