@@ -13,7 +13,7 @@ export function Footer() {
       {/* Texture Pattern Background */}
       <div 
         className="absolute inset-0 z-0 opacity-[0.05] pointer-events-none"
-        style={{ backgroundImage: "url('/images/patterns/pattern-9.png')", backgroundSize: '400px', backgroundRepeat: 'repeat' }}
+        style={{ backgroundImage: "url('/images/patterns/pattern-9.webp')", backgroundSize: '400px', backgroundRepeat: 'repeat' }}
       />
       
       <Container size="lg" className="relative z-10">

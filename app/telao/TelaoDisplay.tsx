@@ -150,7 +150,7 @@ export default function TelaoDisplay({ token }: TelaoDisplayProps) {
       {/* Padrão decorativo sutil de fundo do site */}
       <div 
         className="absolute inset-0 z-0 opacity-[0.035] pointer-events-none mix-blend-multiply"
-        style={{ backgroundImage: "url('/images/patterns/pattern-10.png')", backgroundSize: '400px', backgroundRepeat: 'repeat' }}
+        style={{ backgroundImage: "url('/images/patterns/pattern-10.webp')", backgroundSize: '400px', backgroundRepeat: 'repeat' }}
       />
 
       {/* Cabeçalho minimalista: Logo da Igreja + Momento de Intercessão à esquerda | Botão de Tela Cheia à direita */}

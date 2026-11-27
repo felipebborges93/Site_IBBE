@@ -16,7 +16,7 @@ export function SocialActionSection() {
       <Parallax offset={80} speed={0.4} className="absolute inset-0 z-0 opacity-[0.05] pointer-events-none">
         <div 
           className="w-full h-[120%]"
-          style={{ backgroundImage: "url('/images/patterns/pattern-9.png')", backgroundSize: '400px', backgroundRepeat: 'repeat' }}
+          style={{ backgroundImage: "url('/images/patterns/pattern-9.webp')", backgroundSize: '400px', backgroundRepeat: 'repeat' }}
         />
       </Parallax>
       

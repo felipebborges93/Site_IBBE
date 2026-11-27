@@ -16,7 +16,7 @@ export function PixSection() {
           <Parallax offset={60} speed={0.4} className="absolute inset-0 z-0 opacity-[0.04] pointer-events-none">
             <div 
               className="w-full h-[120%]"
-              style={{ backgroundImage: "url('/images/patterns/pattern-9.png')", backgroundSize: '360px', backgroundRepeat: 'repeat' }}
+              style={{ backgroundImage: "url('/images/patterns/pattern-9.webp')", backgroundSize: '360px', backgroundRepeat: 'repeat' }}
             />
           </Parallax>
 
