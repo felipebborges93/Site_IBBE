@@ -18,7 +18,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bethelresende.com.br"),
+  metadataBase: new URL("https://www.igrejabatistabethel.com.br"),
   title: {
     default: "Igreja Batista Bethel em Resende | IBBE",
     template: "%s | IBBE Resende",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    url: "https://bethelresende.com.br",
+    url: "https://www.igrejabatistabethel.com.br",
     title: "Igreja Batista Bethel em Resende | IBBE",
     description:
       "Uma igreja feita de pessoas. Aqui ninguém caminha só. Cultos, comunidade e acolhimento em Resende/RJ.",
@@ -89,7 +89,7 @@ export default function RootLayout({
     "@type": "Church",
     name: siteConfig.name,
     alternateName: siteConfig.shortName,
-    url: "https://bethelresende.com.br",
+    url: "https://www.igrejabatistabethel.com.br",
     telephone: siteConfig.contact.phone,
     email: siteConfig.contact.email,
     address: {

@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://bethelresende.com.br";
+  const baseUrl = "https://www.igrejabatistabethel.com.br";
 
   return {
     rules: [

@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://bethelresende.com.br";
+  const baseUrl = "https://www.igrejabatistabethel.com.br";
   const lastModified = new Date();
 
   return [
