@@ -5,7 +5,7 @@ import { PageShell } from "@/components/ui/PageShell";
 import { siteConfig } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Ação social | Igreja Batista Bethel em Resende",
+  title: "Ação social",
   description:
     "Cestas básicas, jantar para crianças, Projeto Doce Amor e Embaixadores do Rei: conheça os projetos sociais da Igreja Batista Bethel em Vila Isabel, Resende (RJ).",
   alternates: { canonical: "/acao-social" },

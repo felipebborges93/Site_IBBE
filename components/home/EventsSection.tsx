@@ -2,7 +2,7 @@
 
 import React, { useState, useMemo } from "react";
 import Link from "next/link";
-import { events, type Event } from "@/content/events";
+import { type Event } from "@/content/events";
 import { CalendarBlank, MapPin, Clock, ArrowRight, Tag } from "@phosphor-icons/react";
 import { FadeIn, FadeInStagger, FadeInItem } from "@/components/ui/FadeIn";
 
@@ -14,39 +14,31 @@ const categoryLabels: Record<Event["category"], string> = {
   retiro: "Retiro",
 };
 
-export function EventsSection() {
+const monthNames: Record<string, string> = {
+  "01": "Janeiro", "02": "Fevereiro", "03": "Março", "04": "Abril", "05": "Maio", "06": "Junho",
+  "07": "Julho", "08": "Agosto", "09": "Setembro", "10": "Outubro", "11": "Novembro", "12": "Dezembro",
+};
+
+export function EventsSection({ events }: { events: Event[] }) {
   const [selectedMonth, setSelectedMonth] = useState<string>("todos");
 
-  // Identifica meses disponíveis e suas contagens
+  // Meses que realmente têm eventos
   const monthFilters = useMemo(() => {
+    const months = Array.from(new Set(events.map((e) => e.isoDate.slice(5, 7)))).sort();
     return [
       { id: "todos", label: "Todos os eventos", count: events.length },
-      {
-        id: "out",
-        label: "Outubro",
-        count: events.filter((e) => e.monthLabel.includes("OUT")).length,
-      },
-      {
-        id: "nov",
-        label: "Novembro",
-        count: events.filter((e) => e.monthLabel.includes("NOV")).length,
-      },
-      {
-        id: "dez",
-        label: "Dezembro",
-        count: events.filter((e) => e.monthLabel.includes("DEZ")).length,
-      },
+      ...months.map((m) => ({
+        id: m,
+        label: monthNames[m],
+        count: events.filter((e) => e.isoDate.slice(5, 7) === m).length,
+      })),
     ];
-  }, []);
+  }, [events]);
 
-  // Filtra os eventos de acordo com a seleção
-  const filteredEvents = useMemo(() => {
-    if (selectedMonth === "todos") return events;
-    if (selectedMonth === "out") return events.filter((e) => e.monthLabel.includes("OUT"));
-    if (selectedMonth === "nov") return events.filter((e) => e.monthLabel.includes("NOV"));
-    if (selectedMonth === "dez") return events.filter((e) => e.monthLabel.includes("DEZ"));
-    return events;
-  }, [selectedMonth]);
+  const filteredEvents = useMemo(
+    () => (selectedMonth === "todos" ? events : events.filter((e) => e.isoDate.slice(5, 7) === selectedMonth)),
+    [events, selectedMonth]
+  );
 
   return (
     <section id="eventos" className="py-20 lg:py-24 max-w-[1440px] mx-auto px-6 lg:px-12 scroll-mt-20">

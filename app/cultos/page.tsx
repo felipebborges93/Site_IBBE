@@ -4,7 +4,7 @@ import { PageShell } from "@/components/ui/PageShell";
 import { faqItems, services, siteConfig } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Cultos e horários | Igreja Batista Bethel em Resende",
+  title: "Cultos e horários",
   description:
     "Horários dos cultos de domingo, da Escola Bíblica Dominical, do Bethel Kids e da reunião de oração da Igreja Batista Bethel em Vila Isabel, Resende (RJ).",
   alternates: { canonical: "/cultos" },
@@ -47,8 +47,8 @@ export default function CultosPage() {
               boas-vindas está na porta para recebê-lo, apresentar o espaço e ajudar com o que precisar.
             </p>
             <p>
-              Não há código de vestimenta, e as crianças são bem-vindas: o Bethel Kids cuida delas com atividades
-              seguras e ensino bíblico adequado à idade.
+              Não há código de vestimenta, e as crianças são bem-vindas. Toda quinta-feira, às 19h30, acontece o Bethel
+              Kids, com atividades seguras e ensino bíblico adequado à idade.
             </p>
             <p>
               Estamos em {siteConfig.location.address}, {siteConfig.location.neighborhood}, {siteConfig.location.city}/

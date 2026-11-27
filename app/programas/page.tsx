@@ -4,7 +4,7 @@ import { PageShell } from "@/components/ui/PageShell";
 import { groups, ministries } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Ministérios e Pequenos Grupos | Igreja Batista Bethel em Resende",
+  title: "Ministérios e Pequenos Grupos",
   description:
     "Conheça os ministérios e os Pequenos Grupos Multiplicadores (PGMs) da Igreja Batista Bethel em Resende, com horários e locais de encontro.",
   alternates: { canonical: "/programas" },

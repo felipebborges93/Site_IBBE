@@ -15,7 +15,7 @@ export const ministries: Ministry[] = [
   {
     id: "kids",
     name: "Bethel Kids",
-    description: "Cuidado afetuoso e aprendizado bíblico lúdico para as crianças enquanto os pais celebram o culto.",
+    description: "Toda quinta-feira às 19h30: cuidado afetuoso e aprendizado bíblico lúdico para as crianças.",
   },
   {
     id: "juventude",
