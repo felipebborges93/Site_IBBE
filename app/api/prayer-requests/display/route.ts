@@ -50,6 +50,7 @@ export async function GET(request: Request) {
       .from("prayer_requests")
       .select("id, name, request, is_anonymous, created_at")
       .eq("status", "approved")
+      .eq("allow_public_display", true)
       .eq("displayed", false)
       .gte("created_at", startOfWeekISO)
       .order("created_at", { ascending: true })

@@ -1,6 +1,15 @@
 "use server";
 
-import { createAdminClient } from "@/utils/supabase/server";
+import { createAdminClient, createClient } from "@/utils/supabase/server";
+
+/** Server actions são endpoints públicos: só a equipe autenticada pode usá-las. */
+async function isAuthenticated(): Promise<boolean> {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  return Boolean(user);
+}
 
 export interface TelaoPrayerRequest {
   id: string;
@@ -15,6 +24,8 @@ export interface TelaoPrayerRequest {
  */
 export async function getTelaoPrayerRequests(): Promise<TelaoPrayerRequest[]> {
   try {
+    if (!(await isAuthenticated())) return [];
+
     // Início da semana corrente (Segunda-feira 00:00:00 no fuso de Brasília)
     const formatter = new Intl.DateTimeFormat("en-US", {
       timeZone: "America/Sao_Paulo",
@@ -45,6 +56,7 @@ export async function getTelaoPrayerRequests(): Promise<TelaoPrayerRequest[]> {
       .from("prayer_requests")
       .select("id, name, request, is_anonymous, created_at")
       .eq("status", "approved")
+      .eq("allow_public_display", true)
       .eq("displayed", false)
       .gte("created_at", startOfWeekISO)
       .order("created_at", { ascending: true })
@@ -69,10 +81,13 @@ export async function markPrayerRequestsAsDisplayed(ids: string[]): Promise<bool
   if (!ids || ids.length === 0) return true;
 
   try {
+    if (!(await isAuthenticated())) return false;
+
     const supabase = createAdminClient();
     const { error } = await supabase
       .from("prayer_requests")
       .update({ displayed: true })
+      .eq("status", "approved")
       .in("id", ids);
 
     if (error) {
