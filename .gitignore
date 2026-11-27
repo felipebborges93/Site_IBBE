@@ -32,3 +32,17 @@ playwright-report/
 # GSD
 gsd-core
 
+
+# Originais pesados e materiais de trabalho (ficam so na maquina local)
+fotos/
+*.pdf
+stitch-*.html
+patch*.js
+patch*.ts
+.plan_*.json
+.edge_coverage.json
+.failing_directions.json
+.verify_paths.json
+audit-report.md
+.agents/
+.claude/
