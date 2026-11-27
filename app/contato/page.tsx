@@ -39,6 +39,13 @@ export default function ContatoPage() {
             <span className="text-sm text-marinho/70">Atrás do supermercado Atacadão</span>
           </address>
           <p className="text-sm text-marinho/70">CNPJ {institution.cnpj}</p>
+          <p className="text-sm text-marinho/80">
+            <strong className="text-marinho">Acessibilidade:</strong> rampa de acesso ao templo e demais espaços,
+            banheiro adaptado e fraldário.
+            <br />
+            <strong className="text-marinho">De ônibus:</strong> o ônibus passa em frente à igreja; o ponto fica a cerca
+            de 100 metros da entrada.
+          </p>
           <a
             href={location.googleMapsUrl}
             target="_blank"

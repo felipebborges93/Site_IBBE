@@ -149,8 +149,8 @@ export default function PrivacidadePage() {
               7. Por quanto tempo guardamos
             </h2>
             <p>
-              Guardamos os pedidos de oração pelo tempo necessário para a oração e o acompanhamento pastoral. Você pode
-              pedir a exclusão do seu pedido a qualquer momento, como explicado abaixo.
+              Guardamos os pedidos de oração por 1 (um) ano, contado a partir do envio. Você pode pedir a exclusão do seu
+              pedido a qualquer momento, antes desse prazo, como explicado abaixo.
             </p>
           </section>
 

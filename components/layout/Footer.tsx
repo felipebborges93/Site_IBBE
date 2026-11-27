@@ -74,6 +74,11 @@ export function Footer() {
                   </li>
                 ))}
                 <li>
+                  <Link href="/noticias" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block min-h-[44px]">
+                    Notícias
+                  </Link>
+                </li>
+                <li>
                   <Link href="/nossa-historia" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block min-h-[44px]">
                     Nossa História
                   </Link>

@@ -41,7 +41,7 @@ export function MinistriesSection() {
                 <h4 className="text-xl font-bold text-marinho mt-2 group-hover:text-cobalto transition-colors motion-reduce:transition-none">
                   {ministry.name}
                 </h4>
-                <p className="text-xs sm:text-sm text-marinho/70 mt-2 leading-relaxed">{ministry.description}</p>
+                <p className="text-xs sm:text-sm text-marinho/70 mt-2 leading-relaxed">{ministry.summary}</p>
               </div>
             );
           })}

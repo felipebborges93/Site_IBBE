@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { news } from "@/content/news";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.igrejabatistabethel.com.br";
@@ -71,5 +72,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.5,
     },
+    {
+      url: `${baseUrl}/noticias`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...news.map((post) => ({
+      url: `${baseUrl}/noticias/${post.slug}`,
+      lastModified: new Date(`${post.date}T12:00:00-03:00`),
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
   ];
 }

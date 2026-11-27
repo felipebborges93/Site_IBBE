@@ -13,7 +13,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "criancas",
     question: "Existe espaço preparado para crianças durante o culto?",
-    answer: "Sim! O Bethel Kids acontece toda quinta-feira às 19h30, com voluntários dedicados, atividades lúdicas e ensino bíblico seguro para as crianças.",
+    answer: "Sim! Nos cultos de domingo, durante a pregação, as crianças vão para o culto infantil. E toda quinta-feira, às 19h30, acontece o Bethel Kids, para crianças e adolescentes de 4 a 17 anos, com atividades lúdicas e ensino bíblico seguro.",
   },
   {
     id: "estacionamento",
@@ -24,5 +24,20 @@ export const faqItems: FaqItem[] = [
     id: "visita",
     question: "Preciso ser membro ou avisar antes para participar?",
     answer: "Absolutamente não! Nossas portas estão sempre abertas para receber você e sua família. Sinta-se em casa.",
+  },
+  {
+    id: "acessibilidade",
+    question: "O templo tem acessibilidade?",
+    answer: "Sim. Há rampa de acesso ao templo e aos demais espaços, banheiro adaptado e fraldário.",
+  },
+  {
+    id: "onibus",
+    question: "Como chego de ônibus?",
+    answer: "O ônibus passa em frente à igreja, e o ponto fica a cerca de 100 metros da entrada.",
+  },
+  {
+    id: "duracao",
+    question: "Quanto tempo dura um culto?",
+    answer: "Os cultos duram entre 1h30 e 2h.",
   },
 ];
