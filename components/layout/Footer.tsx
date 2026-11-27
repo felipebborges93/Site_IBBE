@@ -1,8 +1,9 @@
 import React from "react";
 import Link from "next/link";
-import { siteConfig } from "@/content";
+import { siteConfig, institution } from "@/content";
 import { Container } from "@/components/ui/Container";
 import { Logo } from "./Logo";
+import { navLinks } from "./navLinks";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -65,34 +66,16 @@ export function Footer() {
             </h4>
             <nav aria-label="Navegação secundária do rodapé">
               <ul className="space-y-1 text-sm text-gelo/80">
+                {navLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href} className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block min-h-[44px]">
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
                 <li>
-                  <Link href="#inicio" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block">
-                    Início
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#historia" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block">
+                  <Link href="/nossa-historia" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block min-h-[44px]">
                     Nossa História
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#cultos" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block">
-                    Horários de Cultos
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#eventos" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block">
-                    Programação & Eventos
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#grupos" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block">
-                    Pequenos Grupos (PGMs)
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#contato" className="hover:text-white transition-colors motion-reduce:transition-none py-2 inline-block">
-                    Contato & Localização
                   </Link>
                 </li>
               </ul>
@@ -144,6 +127,11 @@ export function Footer() {
                 {siteConfig.location.address} <br />
                 {siteConfig.location.neighborhood} — {siteConfig.location.city}/{siteConfig.location.state} <br />
                 CEP: {siteConfig.location.cep}
+              </p>
+              <p>CNPJ {institution.cnpj}</p>
+              <p>
+                {siteConfig.contact.phone} <br />
+                {siteConfig.contact.email}
               </p>
               <div className="pt-2">
                 <a

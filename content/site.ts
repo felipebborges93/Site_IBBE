@@ -38,7 +38,7 @@ export const siteConfig: SiteConfig = {
   },
   foundationDate: "28/10/2000",
   location: {
-    address: "R. Treze",
+    address: "R. Treze, s/nº",
     neighborhood: "Vila Isabel",
     city: "Resende",
     state: "RJ",

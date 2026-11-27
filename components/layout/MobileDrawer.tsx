@@ -2,17 +2,18 @@
 
 import React, { useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { X, ArrowRight } from "@phosphor-icons/react";
 import { Logo } from "./Logo";
 import { siteConfig } from "@/content/site";
+import { navLinks, isActivePath } from "./navLinks";
 
 export interface MobileDrawerProps {
   isOpen: boolean;
   onClose: () => void;
-  activeId?: string;
 }
 
-export function MobileDrawer({ isOpen, onClose, activeId }: MobileDrawerProps) {
+export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
   const drawerRef = React.useRef<HTMLElement>(null);
   const closeBtnRef = React.useRef<HTMLButtonElement>(null);
 
@@ -64,17 +65,7 @@ export function MobileDrawer({ isOpen, onClose, activeId }: MobileDrawerProps) {
     };
   }, [isOpen, onClose]);
 
-  const navLinks = [
-    { label: "Início", href: "#inicio", id: "inicio" },
-    { label: "Cultos", href: "#cultos", id: "cultos" },
-    { label: "Lives", href: "#lives", id: "lives" },
-    { label: "Nossa história", href: "#historia", id: "historia" },
-    { label: "Eventos", href: "#eventos", id: "eventos" },
-    { label: "PGMs", href: "#grupos", id: "grupos" },
-    { label: "Ação Social", href: "#acao-social", id: "acao-social" },
-    { label: "Oração", href: "#oracao", id: "oracao" },
-    { label: "Contato", href: "#contato", id: "contato" },
-  ];
+  const pathname = usePathname();
 
   return (
     <>
@@ -117,7 +108,7 @@ export function MobileDrawer({ isOpen, onClose, activeId }: MobileDrawerProps) {
         {/* Lista de navegação com rolagem se a tela for muito pequena */}
         <nav className="flex-1 overflow-y-auto px-6 py-6 space-y-1">
           {navLinks.map((link) => {
-            const isActive = activeId === link.id;
+            const isActive = isActivePath(pathname, link.href);
             return (
               <Link
                 key={link.href}
@@ -143,7 +134,7 @@ export function MobileDrawer({ isOpen, onClose, activeId }: MobileDrawerProps) {
             <p>{siteConfig.location.city} - {siteConfig.location.state}</p>
           </div>
           <Link
-            href="#contato"
+            href="/contato"
             onClick={onClose}
             className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-cobalto hover:bg-cobalto/90 text-white text-sm font-bold shadow-md transition-all active:scale-95"
           >
