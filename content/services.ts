@@ -37,7 +37,7 @@ export const services: Service[] = [
     title: "Bethel Kids",
     day: "Quinta-feira",
     time: "19:30",
-    description: "Ministério infantil na igreja com atividades seguras e ensinamentos bíblicos para as crianças.",
+    description: "Ministério infantil toda quinta-feira, com atividades seguras e ensinamentos bíblicos para as crianças.",
     icon: "UsersThree",
   },
   {

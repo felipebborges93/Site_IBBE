@@ -44,7 +44,7 @@ export function VisitSection() {
           <span className="text-6xl font-extrabold text-marinho/25 block mb-4">03</span>
           <h3 className="text-2xl font-bold text-marinho mb-2">Sua família tem lugar</h3>
           <p className="text-sm text-marinho/75 leading-relaxed">
-            As crianças são acolhidas no Bethel Kids com atividades seguras enquanto você assiste ao culto em paz.
+            As crianças têm o Bethel Kids toda quinta-feira às 19h30, com atividades seguras e ensino bíblico.
           </p>
         </div>
       </div>

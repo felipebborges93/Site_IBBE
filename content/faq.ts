@@ -13,7 +13,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "criancas",
     question: "Existe espaço preparado para crianças durante o culto?",
-    answer: "Sim! Temos o Bethel Kids com voluntários dedicados, atividades lúdicas e ensino bíblico seguro durante o culto de celebração de domingo.",
+    answer: "Sim! O Bethel Kids acontece toda quinta-feira às 19h30, com voluntários dedicados, atividades lúdicas e ensino bíblico seguro para as crianças.",
   },
   {
     id: "estacionamento",
