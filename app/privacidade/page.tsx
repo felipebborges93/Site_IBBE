@@ -121,8 +121,15 @@ export default function PrivacidadePage() {
               5. Cookies e conteúdo de terceiros
             </h2>
             <p>
-              Não usamos cookies de publicidade, ferramentas de análise de comportamento nem pixels de redes sociais.
-              Os cookies que nós definimos servem apenas para manter a sessão da equipe pastoral na área restrita.
+              Não usamos ferramentas de análise de comportamento nem pixels de redes sociais. Os cookies que nós
+              definimos servem apenas para manter a sessão da equipe pastoral na área restrita.
+            </p>
+            <p className="mt-3">
+              Se você clicar em <strong>Aceitar</strong> no aviso de cookies, carregamos a tag do{" "}
+              <strong>Google Ads</strong>, que mede quantas pessoas chegam ao site depois de ver nossos anúncios. Ela
+              pode definir cookies e enviar ao Google o endereço IP e dados da visita. Se você clicar em{" "}
+              <strong>Recusar</strong>, nada disso é carregado. Sua escolha fica salva só neste navegador e você pode
+              mudá-la limpando os dados do site.
             </p>
             <p className="mt-3">
               Algumas páginas incorporam conteúdo de terceiros: vídeos do <strong>YouTube</strong> (carregados no modo de
